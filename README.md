@@ -12,11 +12,11 @@ A one-page resume for students and graduates of Massachusetts Institute of Techn
 
 ## Who this is for
 
-Students and graduates of Massachusetts Institute of Technology (MIT) (MIT) writing a resume or CV for internships, placements and jobs.
+Students and graduates of Massachusetts Institute of Technology (MIT) writing a resume or CV for internships, placements and jobs.
 
 ## Keywords
 
-Massachusetts Institute of Technology (MIT) resume template, Massachusetts Institute of Technology (MIT) resume, Massachusetts Institute of Technology (MIT) CV, MIT resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+Massachusetts Institute of Technology resume template, Massachusetts Institute of Technology resume, Massachusetts Institute of Technology CV, MIT resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
